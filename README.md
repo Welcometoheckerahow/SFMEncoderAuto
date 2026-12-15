@@ -2,22 +2,6 @@
 
 An open-source **partial reconstruction** of a Windows utility that watches Source Filmmaker render folders and encodes image sequences to MP4 with FFmpeg.
 
-> **Recovery status:** the uploaded executable was inspected and its embedded Python 3.15 bytecode modules were extracted. The original `.py` source was not recovered. Code in `src/` is a clean-room reconstruction based on the visible application, embedded metadata and behavioral clues; it is not guaranteed to match the original program. See [`recovery/RECOVERY_REPORT.md`](recovery/RECOVERY_REPORT.md) before treating this repository as a faithful restoration.
-
-## What is known about the original
-
-The original executable is a 64-bit Windows PyInstaller application bundling `python315.dll` and Tk/Tcl. Its embedded modules expose functionality for FFmpeg discovery, recursive render-folder scanning, image-sequence and WAV selection, FPS parsing, CPU x264 / NVIDIA NVENC / AMD AMF / Intel QSV encoding, unique output naming, cancellable jobs, progress reporting and pre-render checks.
-
-## Current reconstructed implementation
-
-- Tkinter desktop interface based on the supplied screenshot.
-- FFmpeg discovery and basic encoder probing.
-- Image-sequence selection and MP4 encoding.
-- Optional WAV audio, manual encoding and folder watching.
-- Cancellation and optional deletion of source frames after successful encoding.
-
-Not all original behavior is implemented yet. Consult the recovery report for known gaps. Do not use automatic deletion on valuable renders until you have tested the application with disposable data.
-
 ## Requirements
 
 - Windows 10/11 recommended.
